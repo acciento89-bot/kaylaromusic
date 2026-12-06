@@ -7,7 +7,10 @@ const translations = {
     secondDate: "15 January 2027",
     albumCopy: "Nine dance-pop tracks in English, German and Polish, led by “Somewhere in the Glow”.",
     albumLink: "Album & pre-save",
-    releaseLink: "Release & links"
+    releaseLink: "Release & links",
+    latestReleaseLabel: "LATEST RELEASE · OUT NOW",
+    latestReleaseDate: "20 November 2026",
+    listenLatest: "Listen now"
   },
   de: {
     navMusic: 'Musik', navAbout: 'Über KAYLARO', navSocials: 'Socials', eyebrow: 'POLNISCH / DEUTSCH DANCE & PARTY', heroCopy: 'Eingängige Hooks, moderner Club-Sound und maximale Party-Energie.', listenDebut: "Kommende Releases", discover: "Singles anhören", scroll: 'SCROLL', debutSingle: 'DEBÜTSINGLE', releaseCopy: 'Das erste energiegeladene Kapitel von KAYLARO — für lange Nächte, laute Boxen und einen Hook, der im Kopf bleibt.', spotify: 'Spotify', appleMusic: 'Apple Music', allPlatforms: 'Alle Plattformen', officialVideo: 'Offizielles Musikvideo', streamingNow: 'Jetzt auf Spotify, Apple Music und weiteren Plattformen verfügbar.', aboutLabel: 'ÜBER KAYLARO', aboutTitle: 'Neue Musik.<br>Neue Energie.', aboutCopy: 'KAYLARO verbindet polnische und deutsche Einflüsse mit eingängigen Hooks, moderner elektronischer Produktion und energiegeladenem Dance- und Party-Sound.', aboutRelease: "Entdecke die kommenden Releases und höre <strong>„Ona Mówi Aj Aj“</strong> und die Debütsingle <strong>„Robisz To Specjalnie“</strong>.", follow: 'KAYLARO FOLGEN', coming: 'ONA MÓWI AJ AJ<br>JETZT ANHÖREN.', listenTrack: 'Ona Mówi Aj Aj streamen', imprint: 'Impressum', privacy: 'Datenschutz', heroUpcoming: "NÄCHSTE SINGLE · ONE MORE NIGHT · 08.01.2027", upcomingLabel: "SINGLE · JETZT VERFÜGBAR", upcomingDate: '23. OKTOBER 2026 · OUT NOW', upcomingCopy: "Digi Digi… Aj Aj! Die Dance-Pop-Single von KAYLARO ist jetzt verfügbar.", followRelease: "Single streamen", listenCurrent: 'Debütsingle anhören', upcomingNote: 'Jetzt auf Spotify, Apple Music, YouTube Music und weiteren Plattformen.',
@@ -17,7 +20,10 @@ const translations = {
     secondDate: "15. Januar 2027",
     albumCopy: "Neun Dance-Pop-Tracks auf Englisch, Deutsch und Polnisch. Die Leadsingle heißt „Somewhere in the Glow“.",
     albumLink: "Album & Pre-Save",
-    releaseLink: "Release & Links"
+    releaseLink: "Release & Links",
+    latestReleaseLabel: "AKTUELLER RELEASE · JETZT VERFÜGBAR",
+    latestReleaseDate: "20. November 2026",
+    listenLatest: "Jetzt anhören"
   },
   pl: {
     navMusic: 'Muzyka', navAbout: 'O KAYLARO', navSocials: 'Social media', eyebrow: 'POLSKO / NIEMIECKI DANCE & PARTY', heroCopy: 'Chwytliwe refreny, nowoczesne klubowe brzmienie i maksimum imprezowej energii.', listenDebut: "Nadchodzące premiery", discover: "Posłuchaj singli", scroll: 'DALEJ', debutSingle: 'DEBIUTANCKI SINGIEL', releaseCopy: 'Pierwszy energetyczny rozdział KAYLARO — na długie noce, głośne głośniki i refren, który zostaje w głowie.', spotify: 'Spotify', appleMusic: 'Apple Music', allPlatforms: 'Wszystkie platformy', officialVideo: 'Oficjalny teledysk', streamingNow: 'Dostępne teraz na Spotify, Apple Music i innych platformach.', aboutLabel: 'O KAYLARO', aboutTitle: 'Nowa muzyka.<br>Nowa energia.', aboutCopy: 'KAYLARO łączy polskie i niemieckie wpływy z chwytliwymi refrenami, nowoczesną produkcją elektroniczną oraz energetycznym brzmieniem dance i party.', aboutRelease: "Sprawdź nadchodzące premiery i posłuchaj <strong>„Ona Mówi Aj Aj”</strong> oraz debiutanckiego singla <strong>„Robisz To Specjalnie”</strong>.", follow: 'OBSERWUJ KAYLARO', coming: 'ONA MÓWI AJ AJ<br>JUŻ JEST!', listenTrack: 'Słuchaj Ona Mówi Aj Aj', imprint: 'Impressum', privacy: 'Prywatność', heroUpcoming: "NASTĘPNY SINGIEL · ONE MORE NIGHT · 08.01.2027", upcomingLabel: "SINGIEL · JUŻ DOSTĘPNY", upcomingDate: '23 PAŹDZIERNIKA 2026 · JUŻ JEST', upcomingCopy: "Digi Digi… Aj Aj! Posłuchaj tanecznego singla KAYLARO.", followRelease: "Posłuchaj singla", listenCurrent: 'Posłuchaj debiutanckiego singla', upcomingNote: 'Słuchaj teraz na Spotify, Apple Music, YouTube Music i innych platformach.',
@@ -27,7 +33,10 @@ const translations = {
     secondDate: "15 stycznia 2027",
     albumCopy: "Dziewięć utworów dance-pop po angielsku, niemiecku i polsku. Album zapowiada singiel „Somewhere in the Glow”.",
     albumLink: "Album i pre-save",
-    releaseLink: "Premiera i linki"
+    releaseLink: "Premiera i linki",
+    latestReleaseLabel: "OSTATNIA PREMIERA · JUŻ DOSTĘPNA",
+    latestReleaseDate: "20 listopada 2026",
+    listenLatest: "Posłuchaj teraz"
   }
 };
 
