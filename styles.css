@@ -145,6 +145,7 @@ footer strong { color:#fff; font-size:1.25rem; }
   align-items: center;
   gap: clamp(20px, 4vw, 48px);
 }
+.calendar-album + .calendar-album { margin-top: 18px; }
 .calendar-cover {
   display: block;
   width: 100%;
